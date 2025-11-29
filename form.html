@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> student Form </title>
+        <style>
+            body{
+                background: linear-gradient(135deg, #ff984f, #7c5cff);
+                height: 100vh;
+                display: center;
+                font-size: 20px;
+            }
+            .main{
+                font-weight: bold;
+                font-size: 20px;
+                height: 300px;
+                width: 500px;
+            }
+            .text{
+                text-align: left;
+                font-weight: bold;
+                font-size: 15px;
+            }
+            input{
+                border-radius: 5px;
+                padding:4px;
+                background-color: rgb(195, 193, 190);
+                border: 1px solid #000000;
+            }
+        </style>
+    </head>
+    <body>
+        <center>
+        <h1>...STUDENTS DATA...</h1>
+        </center>
+        <br/>
+        <center>
+        <div class="main">
+        <fieldset style="border: 5px black solid;">
+            <legend> STUDTENTS ENQUIRY FORM </legend>
+        <br/>
+        <div class="text">
+        <form>
+            NAME:<input type="text" name="name" value="" required="" placeholder="Enter your Name..." autofocus=""/>
+            <br/>
+            <br/>
+            EMAIL:<input type="email" name="email" value="" required="" placeholder="Enter your Email..." autofocus="">
+            <br/>
+            <br/>
+            PHONE NO.:<input type="phoneno." name="phoneno." value="" required="" placeholder="Enter your Phone number..." maxlength="10">
+            <br/>
+            <br/>
+            GENDER:
+            <input type="radio" value="m" name="gender"/>Male
+            <input type="radio" value="form" name="gender"/>Female
+            <input type="radio" value="o" name="gender"/>Other
+            <br/>
+            <br/>
+            AGE:<input type="Number" value="age" name="Age" required="" placeholder="Age" min="1" max="30">
+            <br/>
+            <br/>
+            CLASS:
+            <select style="border-radius: 5px; padding:4px; background-color: rgb(195, 193, 190); border: 1px solid #000000;">
+                <option> Please Select a Class </option>
+                <optgroup label="IT">
+                    <option value="fybscit">FYBSCIT</option>
+                    <option value="sybscit">SYBSCIT</option>
+                    <option value="tybscit">TYBSCIT</option>
+                </optgroup>
+                <optgroup label="BCOM">
+                    <option value="fybcom">FYBCOM</option>
+                    <option value="sybcom">SYBCOM</option>
+                    <option value="tybcom">TYBCOM</option>
+                </optgroup>
+            </select>
+            <center>
+            <br/>
+            <br/>
+            <input type="submit" value="Submit" style="background-color: #000000; color:aliceblue; border: 1px solid #ffffff; padding:4px;"/>
+            <input type="reset" value="Reset" style="background-color: #000000; color:aliceblue; border: 1px solid #ffffff; padding:4px;"/>
+            </center>
+            </form>
+        </form>
+        </div>
+        </fieldset>
+        </div>
+        </center>
+    </body>
+</html>
